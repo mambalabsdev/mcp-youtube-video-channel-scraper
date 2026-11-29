@@ -214,7 +214,7 @@ server.registerTool(
       "Scrape public YouTube channels, playlists, and search results: one row per video with title, rounded views, relative date, and length, and a row per channel with subscribers, total views, and links. It does not open single video pages. No YouTube login.",
     annotations: {
       title: "Scrape YouTube videos and channels",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
