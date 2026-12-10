@@ -1,0 +1,47 @@
+{
+  "name": "mamba-youtube-video-channel-scraper",
+  "displayName": "YouTube Channel and Video List Scraper",
+  "version": "1.0.4",
+  "description": "MCP server for YouTube Channel and Video List Scraper. Channels, playlists, and search lists as flat rows. No YouTube login needed. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/youtube-video-channel-scraper",
+  "repository": "https://github.com/mambalabsdev/mcp-youtube-video-channel-scraper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "youtube",
+    "videos",
+    "channels",
+    "playlists",
+    "search"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/youtube-video-channel-scraper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-youtube-video-channel-scraper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-youtube-video-channel-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-youtube-video-channel-scraper@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
