@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs YouTube Channel and Video List Scraper actor on
 
 Give YouTube channels, playlists, or search terms. You get a row per video, with title, rounded views, relative date, and length, a row per channel with subscribers, total views, and links, and a free report per source that says whether its list was read to the end.
 
+New on 2026-12-11: every row also carries `views_per_day` and `published_days_ago`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
