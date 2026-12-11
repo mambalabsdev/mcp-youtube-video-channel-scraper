@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs YouTube Channel and Video List Scraper actor on Apify. Scrape public YouTube channels, playlists, and search lists as flat rows.
 
+![YouTube Channel and Video List Scraper output sample](docs/screenshots/youtube-video-channel-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
